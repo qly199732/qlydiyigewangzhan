@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品详情 - 高端设计师个人作品集</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">DESIGNER</a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="portfolio.html">作品集</a></li>
+                <li><a href="resume.html">简历</a></li>
+                <li><a href="contact.html">联系</a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle" aria-label="切换主题">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" id="theme-icon">
+                    <circle cx="12" cy="12" r="5"/>
+                    <line x1="12" y1="1" x2="12" y2="3"/>
+                    <line x1="12" y1="21" x2="12" y2="23"/>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                    <line x1="1" y1="12" x2="3" y2="12"/>
+                    <line x1="21" y1="12" x2="23" y2="12"/>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                </svg>
+            </button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="work-detail-hero">
+        <div class="work-detail-container">
+            <a href="index.html#featured-work" class="back-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5"/>
+                    <polyline points="12 19 5 12 12 5"/>
+                </svg>
+                返回作品列表
+            </a>
+            <h1 class="work-detail-title" id="work-title">春节营销活动H5</h1>
+            <div class="work-detail-meta" id="work-meta">
+                <span id="work-category">H5设计</span>
+                <span id="work-year">2024</span>
+                <span id="work-client">某知名品牌</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="work-detail-section">
+        <div class="work-detail-container">
+            <div class="work-detail-content">
+                <div class="work-detail-media">
+                    <img id="work-image" src="https://neeko-copilot.bytedance.net/api/text2image?prompt=modern%20H5%20marketing%20page%20design%20minimalist%20blue%20gradient%20spring%20festival%20theme&image_size=portrait_4_3" alt="作品展示">
+                    <video id="work-video" class="video-player" controls poster="assets/images/video1.png" preload="metadata" playsinline>
+                        <source id="video-source" src="" type="video/mp4">
+                    </video>
+                </div>
+                <div class="work-detail-info">
+                    <div class="design-card glass-card">
+                        <h4>项目背景</h4>
+                        <p id="work-background">春节是中华民族最重要的传统节日，也是品牌营销的黄金时期。客户希望通过一个富有节日氛围的H5活动页面，提升品牌曝光度，促进用户互动与转化。</p>
+                    </div>
+                    <div class="design-card glass-card">
+                        <h4>设计思路</h4>
+                        <p id="work-concept">以传统春节元素为基础，融入现代设计语言，打造兼具文化底蕴与时尚感的视觉体验。采用红色为主色调，搭配金色点缀，营造喜庆热烈的节日氛围。</p>
+                    </div>
+                    <div class="design-card glass-card">
+                        <h4>设计亮点</h4>
+                        <ul id="work-highlights">
+                            <li>渐变色彩过渡自然，视觉层次分明</li>
+                            <li>动态交互效果增强用户参与感</li>
+                            <li>响应式设计适配多种设备</li>
+                            <li>数据可视化展示活动成果</li>
+                        </ul>
+                    </div>
+                    <div class="design-card glass-card">
+                        <h4>技术实现</h4>
+                        <ul id="work-tech">
+                            <li>HTML5 + CSS3 动画</li>
+                            <li>JavaScript 交互逻辑</li>
+                            <li>响应式布局适配</li>
+                            <li>性能优化与加载策略</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 全能设计师. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/work-detail.js"></script>
+</body>
+</html>
